@@ -1,7 +1,8 @@
 # ZFS for Harvey-OS
 ZFS is the LVM and File System designed by Sun Microsystems. ZFS for Harvey-OS is based on ZFS/FUSE for Linux, done as part of the Google Summer of Code 2006 initiative.
 
-Harvey is an effort to provide a modern, distributed, 64 bit operating system. More info at [harvey.org](http://harvey-os.org)
+[Harvey](http://harvey-os.org) is an effort to provide a modern, distributed, 64 bit operating system.
+ 
 ## Prerequisites
 The compilation process was tested on Debian 8. It must be very similar in Ubuntu and derivatives.
 
